@@ -1,0 +1,286 @@
+{
+  "plan_semanal": [
+    {
+      "dia": "Lunes",
+      "enfoque": "Activación de Tren Inferior y Equilibrio",
+      "objetivo": "Despertar los músculos de las piernas y mejorar la estabilidad para construir confianza en el movimiento.",
+      "calentamiento": [
+        {
+          "nombre_ejercicio": "Movilidad de Tobillo Sentado",
+          "series": 2,
+          "repeticiones": "10 círculos por dirección, por pie",
+          "instrucciones": [
+            "Siéntate en una silla con la espalda recta y los pies apoyados en el suelo.",
+            "Levanta un pie ligeramente del suelo.",
+            "Gira lentamente el tobillo en círculos amplios, primero en el sentido de las agujas del reloj y luego en sentido contrario.",
+            "Completa las repeticiones y cambia de pie."
+          ]
+        },
+        {
+          "nombre_ejercicio": "Marcha Sentado",
+          "series": 1,
+          "tiempo": "60 segundos",
+          "instrucciones": [
+            "Sentado en el borde de una silla, mantén la espalda recta.",
+            "Levanta una rodilla hacia el pecho, como si estuvieras marchando, y luego bájala.",
+            "Alterna las piernas a un ritmo cómodo y constante."
+          ]
+        }
+      ],
+      "parte_principal": [
+        {
+          "nombre_ejercicio": "Sentarse y Levantarse de una Silla",
+          "series": 3,
+          "repeticiones": "8-12",
+          "descanso": "60 segundos",
+          "musculos_principales": "Cuádriceps, Glúteos.",
+          "musculos_secundarios": "Isquiotibiales, Músculos del core.",
+          "instrucciones": [
+            "Siéntate en el borde de una silla firme, con los pies apoyados en el suelo al ancho de las caderas.",
+            "Cruza los brazos sobre el pecho o extiéndelos hacia adelante para tener equilibrio.",
+            "Inclina ligeramente el torso hacia adelante y empuja con las piernas para ponerte de pie de forma controlada.",
+            "Invierte el movimiento para volver a sentarte lentamente, sin dejarte caer."
+          ],
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Usar el impulso de los brazos para levantarse.",
+              "correccion": "Mantén los brazos cruzados en el pecho para enfocarte en la fuerza de las piernas."
+            },
+            {
+              "fallo": "Dejarse caer al sentarse.",
+              "correccion": "Controla el descenso en todo momento, como si te fueras a sentar en cámara lenta."
+            }
+          ],
+          "regresion": "Usa los reposabrazos de la silla para ayudarte ligeramente al subir y bajar."
+        },
+        {
+          "nombre_ejercicio": "Elevación de Talones de Pie (Apoyado)",
+          "series": 3,
+          "repeticiones": "15-20",
+          "descanso": "45 segundos",
+          "musculos_principales": "Gemelos (Gastrocnemio y Sóleo).",
+          "instrucciones": [
+            "Ponte de pie detrás de una silla o frente a una pared, usando las manos para mantener el equilibrio.",
+            "Manteniendo las piernas rectas, levanta los talones del suelo tan alto como puedas, empujando con las puntas de los pies.",
+            "Haz una pausa en la parte superior y luego baja los talones lentamente."
+          ]
+        }
+      ],
+      "enfriamiento": [
+        {
+          "nombre_ejercicio": "Estiramiento de Isquiotibiales Sentado",
+          "tiempo": "30 segundos por cada lado",
+          "instrucciones": [
+            "Siéntate en el borde de una silla. Estira una pierna hacia adelante, manteniendo el talón en el suelo y los dedos apuntando hacia arriba.",
+            "Manteniendo la espalda recta, inclínate hacia adelante desde las caderas hasta sentir un estiramiento suave en la parte posterior del muslo.",
+            "Sostén la posición y luego cambia de pierna."
+          ]
+        }
+      ]
+    },
+    {
+      "dia": "Martes",
+      "enfoque": "Descanso o Caminata Ligera",
+      "objetivo": "Permitir que el cuerpo se recupere y asimile el trabajo del día anterior. Una caminata suave puede ayudar a la circulación.",
+      "recomendaciones": [
+        "Si te sientes bien, realiza una caminata de 15-20 minutos a un ritmo cómodo.",
+        "Escucha a tu cuerpo. Si sientes dolor o fatiga excesiva, el descanso completo es la mejor opción.",
+        "Asegúrate de mantener una buena hidratación durante todo el día."
+      ]
+    },
+    {
+      "dia": "Miércoles",
+      "enfoque": "Fortalecimiento de Cadera y Tren Superior",
+      "objetivo": "Activar los músculos de la cadera, que son clave para la estabilidad de la rodilla, y fortalecer brazos y espalda para tareas diarias.",
+      "calentamiento": [
+        {
+          "nombre_ejercicio": "Rotaciones de Hombros",
+          "series": 2,
+          "repeticiones": "10 hacia adelante, 10 hacia atrás",
+          "instrucciones": [
+            "De pie o sentado, con los brazos relajados a los lados.",
+            "Eleva los hombros hacia las orejas, luego llévalos hacia atrás, hacia abajo y finalmente hacia adelante, completando un círculo.",
+            "Realiza los movimientos de forma lenta y controlada."
+          ]
+        },
+        {
+          "nombre_ejercicio": "Aperturas de Pecho",
+          "series": 1,
+          "repeticiones": 12,
+          "instrucciones": [
+            "De pie o sentado, entrelaza las manos detrás de la espalda o sujeta los lados de una silla.",
+            "Saca pecho y junta los omóplatos, sintiendo un estiramiento en la parte frontal de los hombros y el pecho.",
+            "Mantén la posición por 2 segundos y relaja. Repite."
+          ]
+        }
+      ],
+      "parte_principal": [
+        {
+          "nombre_ejercicio": "Elevación Lateral de Pierna de Pie (Apoyado)",
+          "series": 3,
+          "repeticiones": "10-15 por pierna",
+          "descanso": "45 segundos",
+          "musculos_principales": "Glúteo medio (Abductores de cadera).",
+          "instrucciones": [
+            "Ponte de pie al lado de una pared o silla para apoyarte.",
+            "Manteniendo el torso erguido y la pierna recta, levanta una pierna hacia el lado tan alto como sea cómodo, sin inclinar el cuerpo.",
+            "Baja la pierna de forma controlada. Completa las repeticiones y cambia de lado."
+          ],
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Inclinar el torso hacia el lado opuesto.",
+              "correccion": "Reduce la altura de la elevación y concéntrate en mantener el cuerpo completamente vertical."
+            }
+          ]
+        },
+        {
+          "nombre_ejercicio": "Remo con Banda Elástica Sentado",
+          "series": 3,
+          "repeticiones": "12-15",
+          "descanso": "60 segundos",
+          "musculos_principales": "Dorsales, Romboides, Bíceps.",
+          "instrucciones": [
+            "Siéntate en el suelo con las piernas extendidas (o en una silla). Pasa una banda elástica alrededor de las plantas de los pies.",
+            "Sujeta los extremos de la banda con ambas manos. Manteniendo la espalda recta, tira de la banda hacia tu abdomen.",
+            "Aprieta los omóplatos en la parte final del movimiento. Regresa lentamente a la posición inicial."
+          ]
+        },
+        {
+          "nombre_ejercicio": "Flexiones en la Pared",
+          "series": 3,
+          "repeticiones": "10-15",
+          "descanso": "60 segundos",
+          "musculos_principales": "Pectorales, Deltoides, Tríceps.",
+          "instrucciones": [
+            "Ponte de pie frente a una pared, a un brazo de distancia.",
+            "Coloca las palmas de las manos en la pared, un poco más anchas que tus hombros.",
+            "Manteniendo el cuerpo recto, flexiona los codos y acerca el pecho a la pared.",
+            "Empuja con fuerza para volver a la posición inicial."
+          ]
+        }
+      ],
+      "enfriamiento": [
+        {
+          "nombre_ejercicio": "Estiramiento del Gato-Vaca Sentado",
+          "repeticiones": "8-10 ciclos",
+          "instrucciones": [
+            "Siéntate en una silla con las manos en las rodillas.",
+            "Inhala mientras arqueas la espalda y sacas pecho (Vaca).",
+            "Exhala mientras redondeas la espalda y metes el ombligo (Gato)."
+          ]
+        }
+      ]
+    },
+    {
+      "dia": "Jueves",
+      "enfoque": "Descanso o Caminata Ligera",
+      "objetivo": "Promover la recuperación activa y mantener el hábito de movimiento diario sin generar fatiga.",
+      "recomendaciones": [
+        "Una caminata de 15-20 minutos en un parque o lugar agradable es ideal.",
+        "Presta atención a tu postura al caminar: espalda recta, hombros relajados.",
+        "Si prefieres, puedes hacer estiramientos muy suaves en casa."
+      ]
+    },
+    {
+      "dia": "Viernes",
+      "enfoque": "Circuito de Cuerpo Completo y Core",
+      "objetivo": "Integrar los movimientos aprendidos en una rutina fluida para mejorar la resistencia y fortalecer el centro del cuerpo.",
+      "calentamiento": [
+        {
+          "nombre_ejercicio": "Marcha Sentado con Toque de Talón",
+          "series": 1,
+          "tiempo": "60 segundos",
+          "instrucciones": [
+            "Siéntate en una silla. Alterna levantando una rodilla y luego extendiendo la otra pierna para tocar el suelo con el talón.",
+            "Mantén un ritmo constante y suave."
+          ]
+        }
+      ],
+      "parte_principal": {
+        "tipo": "Circuito (Realizar un ejercicio tras otro, descansar al final)",
+        "rondas": "2-3",
+        "descanso_entre_rondas": "90-120 segundos",
+        "ejercicios": [
+          {
+            "nombre_ejercicio": "Sentarse y Levantarse de una Silla",
+            "repeticiones": 10
+          },
+          {
+            "nombre_ejercicio": "Flexiones en la Pared",
+            "repeticiones": 10
+          },
+          {
+            "nombre_ejercicio": "Elevación de Talones de Pie (Apoyado)",
+            "repeticiones": 15
+          },
+          {
+            "nombre_ejercicio": "Puente de Glúteos (en el suelo)",
+            "repeticiones": 12,
+            "instrucciones": [
+              "Acuéstate boca arriba con las rodillas flexionadas y los pies en el suelo.",
+              "Levanta las caderas hacia el techo, apretando los glúteos.",
+              "Baja lentamente."
+            ]
+          }
+        ]
+      },
+      "enfriamiento": [
+        {
+          "nombre_ejercicio": "Estiramiento de Rodilla al Pecho",
+          "tiempo": "30 segundos por cada lado",
+          "instrucciones": [
+            "Acuéstate boca arriba. Lleva una rodilla hacia tu pecho, ayudándote con las manos.",
+            "Mantén el estiramiento suave y cambia de pierna."
+          ]
+        },
+        {
+          "nombre_ejercicio": "Torsión de Columna Acostado",
+          "tiempo": "30 segundos por cada lado",
+          "instrucciones": [
+            "Acuéstate boca arriba con las rodillas flexionadas. Deja caer ambas rodillas juntas hacia un lado, manteniendo los hombros en el suelo.",
+            "Gira la cabeza hacia el lado opuesto. Sostén y cambia de lado."
+          ]
+        }
+      ]
+    },
+    {
+      "dia": "Sábado",
+      "enfoque": "Descanso Total",
+      "objetivo": "Permitir una recuperación completa del cuerpo y la mente. El descanso es fundamental para la adaptación y el progreso.",
+      "recomendaciones": [
+        "Realiza actividades relajantes que disfrutes.",
+        "Asegura una buena noche de sueño.",
+        "Mantén una nutrición equilibrada y una buena hidratación."
+      ]
+    },
+    {
+      "dia": "Domingo",
+      "enfoque": "Movilidad y Flexibilidad",
+      "objetivo": "Cerrar la semana mejorando el rango de movimiento de las articulaciones y aliviando la rigidez muscular.",
+      "sesion_movilidad": [
+        {
+          "nombre_ejercicio": "Estiramiento del Gato-Vaca Sentado",
+          "repeticiones": "10 ciclos"
+        },
+        {
+          "nombre_ejercicio": "Estiramiento de Isquiotibiales Sentado",
+          "tiempo": "30 segundos por pierna"
+        },
+        {
+          "nombre_ejercicio": "Estiramiento de Cuádriceps de Pie (Apoyado)",
+          "tiempo": "20-30 segundos por pierna",
+          "instrucciones": [
+            "De pie, apoyado en una pared, sujeta el tobillo y lleva el talón hacia el glúteo suavemente."
+          ]
+        },
+        {
+          "nombre_ejercicio": "Estiramiento de Pecho en el Marco de una Puerta",
+          "tiempo": "30 segundos",
+          "instrucciones": [
+            "Coloca los antebrazos en el marco de una puerta y da un paso suave hacia adelante hasta sentir el estiramiento."
+          ]
+        }
+      ]
+    }
+  ]
+}

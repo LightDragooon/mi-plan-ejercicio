@@ -1,0 +1,689 @@
+{
+  "plan_semanal": [
+    {
+      "dia": "Lunes",
+      "enfoque": "Fuerza Tren Inferior y Estabilidad de Rodilla",
+      "objetivo": "Construir una base muscular sólida que proteja tu rodilla y acelere tu metabolismo.",
+      "calentamiento": [
+        {
+          "nombre_ejercicio": "Glute Bridge (Puente de Glúteos)",
+          "series": 2,
+          "repeticiones": 15,
+          "musculos_principales": "Glúteo mayor.",
+          "musculos_secundarios": "Isquiotibiales, Erectores espinales, Recto abdominal (como estabilizador).",
+          "instrucciones": [
+            "Acuéstate boca arriba con las rodillas flexionadas y los pies apoyados en el suelo, separados a la anchura de las caderas, cerca de los glúteos.",
+            "Coloca los brazos a los lados con las palmas hacia abajo.",
+            "Exhala mientras empujas a través de los talones y contraes los glúteos para levantar las caderas del suelo.",
+            "Eleva las caderas hasta que el cuerpo forme una línea recta desde los hombros hasta las rodillas.",
+            "Haz una pausa en la parte superior, apretando los glúteos con fuerza.",
+            "Inhala mientras bajas las caderas de forma controlada a la posición inicial."
+          ],
+          "tecnica_respiracion": "Exhala al elevar las caderas. Inhala al bajar las caderas.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Hiperextensión de la columna lumbar (arquear la espalda baja).",
+              "correccion": "Mantén el core activado y concéntrate en la contracción de los glúteos. No eleves las caderas más allá del punto de alineación hombros-rodillas."
+            },
+            {
+              "fallo": "Empujar con las puntas de los pies.",
+              "correccion": "Empuja firmemente a través de los talones. Puedes levantar ligeramente los dedos de los pies del suelo para asegurar esto."
+            }
+          ],
+          "progresion": "Single-Leg Glute Bridge (Puente de Glúteos a una pierna).",
+          "regresion": "Reducir el rango de movimiento, elevando las caderas solo a mitad de camino."
+        },
+        {
+          "nombre_ejercicio": "Leg Swings (Balanceos de Pierna)",
+          "series": 1,
+          "repeticiones": "15 por pierna (adelante-atrás y lateral)",
+          "musculos_principales": "(Adelante-Atrás) Flexores de la cadera, Glúteos, Isquiotibiales. (Lateral) Aductores, Abductores (glúteo medio).",
+          "musculos_secundarios": "Músculos del core para la estabilización pélvica.",
+           "instrucciones": [
+            "De pie, junto a una pared o soporte para mantener el equilibrio.",
+            "Manteniendo el torso erguido y el core activado, balancea una pierna hacia adelante y hacia atrás como un péndulo.",
+            "Comienza con un rango de movimiento pequeño y auméntelo gradualmente. El movimiento debe ser fluido y controlado, sin forzar.",
+            "Completa las repeticiones y luego cambia de pierna.",
+            "Para el balanceo lateral, colócate de frente al soporte y balancea la pierna de lado a lado, cruzando por delante del cuerpo."
+          ],
+          "tecnica_respiracion": "Exhala mientras la pierna se balancea hacia su punto más alto (adelante o hacia el lado). Inhala mientras regresa.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Arquear la espalda o mover el torso.",
+              "correccion": "Mantén el core firmemente activado y el torso inmóvil. Reduce el rango del balanceo si es necesario."
+            },
+            {
+              "fallo": "Movimiento forzado o de rebote.",
+              "correccion": "El movimiento debe ser fluido y controlado por la musculatura, no por la inercia."
+            }
+          ],
+          "progresion": "Aumentar el rango de movimiento y la velocidad del balanceo de forma controlada.",
+          "regresion": "Reducir el rango de movimiento a un péndulo pequeño y lento."
+        }
+      ],
+      "parte_principal": [
+        {
+          "nombre_ejercicio": "Box Pistol Squat (Sentadilla a una Pierna en Caja/Silla)",
+          "series": 4,
+          "repeticiones": "8-10 por pierna",
+          "descanso": "90 segundos",
+          "musculos_principales": "Cuádriceps, Glúteo mayor y medio (de la pierna de trabajo).",
+          "musculos_secundarios": "Isquiotibiales, Aductores, Flexores de la cadera (de la pierna extendida), Músculos del tobillo y pie (para el equilibrio), Core.",
+          "instrucciones": [
+            "Ponte de pie sobre una pierna frente a una silla o banco, con la otra pierna extendida hacia adelante.",
+            "Extiende los brazos hacia adelante para mantener el equilibrio.",
+            "Inhala mientras flexionas la rodilla y la cadera de la pierna de apoyo, bajando el cuerpo de forma controlada hasta sentarte suavemente en la caja.",
+            "Mantén el talón de la pierna de apoyo firmemente en el suelo.",
+            "Exhala mientras empujas con fuerza a través del pie de apoyo para volver a la posición inicial."
+          ],
+          "tecnica_respiracion": "Inhala profundamente en la parte superior. Baja de forma controlada. Exhala con fuerza durante la fase de ascenso.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Levantar el talón del suelo. Indica falta de movilidad en el tobillo.",
+              "correccion": "Trabaja en la movilidad de la dorsiflexión. Como solución temporal, eleva el talón sobre un disco pequeño o libro."
+            },
+            {
+              "fallo": "Valgo de rodilla (la rodilla se va hacia adentro). Indica debilidad del glúteo medio.",
+              "correccion": "Concéntrate en mantener la rodilla alineada con el pie. Fortalece los abductores de la cadera."
+            }
+          ],
+          "progresion": "Utiliza una superficie progresivamente más baja para aumentar el rango de movimiento.",
+          "regresion": "Usa una superficie más alta o ayúdate ligeramente con las manos en la silla para subir."
+        },
+        {
+          "nombre_ejercicio": "Single-Leg Glute Bridge (Puente de Glúteos a una pierna)",
+          "series": 3,
+          "repeticiones": "12-15 por pierna",
+          "descanso": "60 segundos",
+          "musculos_principales": "Glúteo mayor.",
+          "musculos_secundarios": "Isquiotibiales, Erectores espinales, Recto abdominal (como estabilizador).",
+          "instrucciones": [
+            "Acuéstate boca arriba con las rodillas flexionadas y un pie apoyado en el suelo, cerca de los glúteos. Extiende la otra pierna.",
+            "Coloca los brazos a los lados con las palmas hacia abajo.",
+            "Exhala mientras empujas a través del talón del pie apoyado y contraes los glúteos para levantar las caderas del suelo.",
+            "Eleva las caderas hasta que el cuerpo forme una línea recta desde los hombros hasta la rodilla de la pierna de apoyo.",
+            "Haz una pausa en la parte superior, apretando los glúteos con fuerza.",
+            "Inhala mientras bajas las caderas de forma controlada a la posición inicial."
+          ],
+          "tecnica_respiracion": "Exhala al elevar las caderas. Inhala al bajar las caderas.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Hiperextensión de la columna lumbar. Se realiza el movimiento con la espalda baja en lugar de los glúteos.",
+              "correccion": "Mantén el core activado y concéntrate en la contracción de los glúteos. No eleves las caderas más allá del punto de alineación hombros-rodillas."
+            }
+          ],
+          "progresion": "Coloca el pie de apoyo sobre una superficie elevada para aumentar el rango de movimiento.",
+          "regresion": "Realiza el puente de glúteos con ambos pies en el suelo."
+        }
+      ],
+      "enfriamiento": [
+        {
+          "nombre_ejercicio": "Inchworm (Gusano)",
+          "series": 1,
+          "repeticiones": "6-8 lentas",
+          "musculos_principales": "Isquiotibiales, Gemelos, Músculos del core (recto abdominal, transverso), Deltoides.",
+          "musculos_secundarios": "Tríceps, Pectorales, Músculos de la espalda baja.",
+          "instrucciones": [
+            "Comienza de pie, con los pies separados a la anchura de las caderas.",
+            "Inclina el torso hacia adelante desde las caderas, manteniendo las piernas lo más rectas posible, y coloca las manos en el suelo.",
+            "Camina con las manos hacia adelante, una a una, hasta alcanzar una posición de plancha alta.",
+            "Mantén el core firme para evitar que las caderas se hundan.",
+            "Desde la posición de plancha, camina con los pies hacia las manos, dando pasos pequeños y manteniendo las piernas rectas.",
+            "Ponte de pie lentamente para completar una repetición."
+          ],
+          "tecnica_respiracion": "Exhala al inclinarte hacia el suelo. Inhala mientras caminas a plancha. Exhala mientras caminas con los pies hacia las manos.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Flexionar demasiado las rodillas.",
+              "correccion": "Mantén las piernas tan rectas como sea posible, permitiendo solo una ligera flexión si es necesario."
+            }
+          ],
+          "progresion": "Añadir una flexión de brazos en la posición de plancha.",
+          "regresion": "Caminar con las manos hacia adelante y de regreso, sin mover los pies."
+        },
+        {
+          "nombre_ejercicio": "Estiramiento de Cuádriceps de Pie",
+          "tiempo": "30 segundos por cada lado",
+          "musculos_principales": "Cuádriceps.",
+          "instrucciones": [
+            "De pie, apóyate en una pared si es necesario.",
+            "Flexiona una rodilla y sujeta el tobillo con la mano del mismo lado.",
+            "Lleva el talón hacia el glúteo hasta sentir un estiramiento en la parte frontal del muslo.",
+            "Mantén la espalda recta y las rodillas juntas."
+          ]
+        },
+        {
+          "nombre_ejercicio": "Estiramiento de Glúteo (Figura 4)",
+          "tiempo": "30 segundos por cada lado",
+          "musculos_principales": "Glúteo mayor y medio, Piriforme.",
+          "instrucciones": [
+            "Acuéstate boca arriba con las rodillas flexionadas.",
+            "Cruza el tobillo derecho sobre la rodilla izquierda.",
+            "Entrelaza las manos detrás del muslo izquierdo y tira suavemente hacia el pecho hasta sentir el estiramiento en el glúteo derecho.",
+            "Mantén la cabeza y los hombros en el suelo."
+          ]
+        }
+      ]
+    },
+    {
+      "dia": "Martes",
+      "enfoque": "Acondicionamiento Metabólico (Bajo Impacto) + Core",
+      "objetivo": "Elevar el ritmo cardíaco para quemar grasa y fortalecer la zona abdominal sin impacto.",
+      "calentamiento": [
+        {
+          "nombre_ejercicio": "Step-Jacks (Jumping Jacks sin salto)",
+          "series": 2,
+          "tiempo": "60 segundos",
+          "descanso": "15 segundos",
+          "musculos_principales": "Deltoides (medial), Glúteo medio y menor, Aductores y abductores de la cadera.",
+          "musculos_secundarios": "Cuádriceps, Isquiotibiales, Músculos del core.",
+          "instrucciones": [
+            "Comienza de pie, con los pies juntos y los brazos a los lados.",
+            "Da un paso lateral con un pie, mientras elevas los brazos lateralmente por encima de la cabeza.",
+            "Regresa a la posición inicial y repite inmediatamente hacia el otro lado.",
+            "Alterna lados a un ritmo rápido y constante."
+          ],
+          "tecnica_respiracion": "Mantén un ritmo respiratorio constante. Exhala al dar el paso hacia afuera, inhala al volver al centro.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Movimiento descoordinado.",
+              "correccion": "Comienza lentamente, dominando la coordinación antes de aumentar la velocidad."
+            }
+          ],
+          "progresion": "Aumentar la velocidad del movimiento.",
+          "regresion": "Reducir la velocidad y el tamaño del paso."
+        },
+        {
+          "nombre_ejercicio": "Torso Twists (Torsiones de Tronco)",
+          "series": 2,
+          "repeticiones": "15 a cada lado",
+          "descanso": "15 segundos",
+          "musculos_principales": "Oblicuos (interno y externo), Músculos rotadores de la columna.",
+          "musculos_secundarios": "Recto abdominal, Erectores espinales, Glúteos.",
+          "instrucciones": [
+            "De pie, con los pies separados a la anchura de los hombros y las rodillas ligeramente flexionadas.",
+            "Cruce las manos sobre el pecho.",
+            "Manteniendo la pelvis estable, rota el torso de un lado a otro de forma controlada."
+          ],
+          "tecnica_respiracion": "Exhala al girar, inhala al regresar al centro.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Girar desde las caderas.",
+              "correccion": "Concéntrate en mantener las caderas apuntando hacia adelante."
+            }
+          ],
+          "progresion": "Zancada estática con torsión.",
+          "regresion": "Torsiones sentado en una silla."
+        }
+      ],
+      "parte_principal": {
+        "tipo": "Circuito",
+        "rondas": 4,
+        "descanso_entre_rondas": "90 segundos",
+        "ejercicios": [
+          {
+            "nombre_ejercicio": "Push-ups (Flexiones de Brazos)",
+            "repeticiones": "12-15 (o al fallo)",
+            "musculos_principales": "Pectoral mayor, Deltoides anterior, Tríceps braquial.",
+            "musculos_secundarios": "Serrato anterior, Core, Glúteos, Cuádriceps.",
+            "instrucciones": [
+              "Comienza en posición de plancha alta, manos ligeramente más anchas que los hombros.",
+              "Tu cuerpo debe formar una línea recta. Activa core y glúteos.",
+              "Inhala al bajar el cuerpo como una unidad, con los codos a 45 grados del torso.",
+              "Exhala al empujar con fuerza para volver a la posición inicial."
+            ],
+            "tecnica_respiracion": "Inhala al bajar, exhala al subir.",
+            "fallos_comunes_y_correcciones": [
+              {
+                "fallo": "Hundimiento de la cadera.",
+                "correccion": "Contrae activamente glúteos y abdomen."
+              }
+            ],
+            "progresion": "Flexiones Declinadas (pies elevados).",
+            "regresion": "Flexiones Inclinadas (manos elevadas)."
+          },
+          {
+            "nombre_ejercicio": "Plank (Plancha Frontal)",
+            "tiempo": "45 segundos",
+            "musculos_principales": "Recto abdominal, Transverso del abdomen, Oblicuos.",
+            "musculos_secundarios": "Glúteos, Cuádriceps, Erectores espinales, Serrato anterior.",
+            "instrucciones": [
+              "Apoya los antebrazos en el suelo con los codos debajo de los hombros.",
+              "Extiende las piernas, apoyándote en las puntas de los pies.",
+              "Eleva las caderas para formar una línea recta desde la cabeza hasta los talones.",
+              "Activa el core y contrae los glúteos."
+            ],
+            "tecnica_respiracion": "Respira de forma controlada, sin contener el aire.",
+            "fallos_comunes_y_correcciones": [
+              {
+                "fallo": "Hundimiento o elevación excesiva de la cadera.",
+                "correccion": "Mantén la alineación corporal."
+              }
+            ],
+            "progresion": "Plancha con elevación de pierna/brazo alterno.",
+            "regresion": "Plancha sobre rodillas."
+          },
+          {
+            "nombre_ejercicio": "Hollow Body Hold",
+            "tiempo": "30-45 segundos",
+            "musculos_principales": "Recto abdominal, Transverso del abdomen.",
+            "musculos_secundarios": "Oblicuos, Flexores de la cadera, Cuádriceps.",
+            "instrucciones": [
+              "Acuéstate boca arriba.",
+              "Presiona la zona lumbar firmemente contra el suelo.",
+              "Levanta cabeza, hombros y piernas del suelo.",
+              "Extiende brazos y piernas, formando una 'C' con tu cuerpo."
+            ],
+            "tecnica_respiracion": "Respira de forma superficial y controlada.",
+            "fallos_comunes_y_correcciones": [
+              {
+                "fallo": "Arquear la espalda baja.",
+                "correccion": "Presiona el ombligo contra el suelo. Si se arquea, flexiona más las rodillas."
+              }
+            ],
+            "progresion": "Hollow Body Rocks (balanceo suave).",
+            "regresion": "Tucked Hollow Body Hold (rodillas flexionadas hacia el pecho)."
+          }
+        ]
+      },
+      "enfriamiento": [
+        {
+          "nombre_ejercicio": "Cat-Cow Stretch (Estiramiento Gato-Vaca)",
+          "series": 1,
+          "repeticiones": "10-15 ciclos",
+          "musculos_principales": "Erectores espinales, Recto abdominal, Músculos intercostales.",
+          "musculos_secundarios": "Músculos del cuello, Dorsal ancho, Serrato anterior.",
+          "instrucciones": [
+            "Comienza en posición de cuadrupedia (manos debajo de hombros, rodillas debajo de caderas).",
+            "Inhala mientras arqueas la espalda, dejando caer el abdomen (Vaca).",
+            "Exhala mientras redondeas la columna vertebral hacia el techo (Gato).",
+            "Sincroniza el movimiento con una respiración lenta y controlada."
+          ],
+          "tecnica_respiracion": "Inhala en Vaca, exhala en Gato.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Moverse demasiado rápido.",
+              "correccion": "Concéntrate en la respiración y el movimiento segmentario de la columna."
+            }
+          ]
+        },
+        {
+          "nombre_ejercicio": "Thoracic Spine Windmills (Molinos Torácicos)",
+          "series": 1,
+          "repeticiones": "8-10 por lado",
+          "musculos_principales": "Músculos rotadores torácicos, Oblicuos, Pectorales, Dorsal ancho.",
+          "musculos_secundarios": "Deltoides, Serrato anterior.",
+          "instrucciones": [
+            "Acuéstate de lado con rodillas y caderas flexionadas a 90 grados.",
+            "Extiende ambos brazos rectos frente a ti, con las palmas juntas.",
+            "Manteniendo la pelvis fija, inhala y levanta el brazo superior, dibujando un gran arco por encima de la cabeza.",
+            "Sigue la mano con la mirada mientras rotas el torso.",
+            "Exhala mientras regresas lentamente."
+          ],
+          "tecnica_respiracion": "Inhala al abrir, exhala al cerrar.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "La pelvis rota junto con el torso.",
+              "correccion": "Mantén las rodillas juntas (puedes usar una almohada) para bloquear la pelvis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dia": "Miércoles",
+      "enfoque": "Fuerza e Hipertrofia (Tren Superior)",
+      "objetivo": "Desarrollar fuerza funcional y masa muscular en espalda, pecho y hombros para acelerar el metabolismo.",
+      "calentamiento": [
+        {
+          "nombre_ejercicio": "Arm Circles (Círculos de Brazos)",
+          "series": 2,
+          "tiempo": "30 segundos por dirección",
+          "descanso": "15 segundos",
+          "musculos_principales": "Deltoides, Músculos del manguito rotador.",
+          "musculos_secundarios": "Trapecio, Pectoral, Bíceps, Tríceps.",
+          "instrucciones": [
+            "De pie, brazos extendidos a los lados, paralelos al suelo.",
+            "Inicia un movimiento circular controlado, empezando con círculos pequeños y aumentando el diámetro.",
+            "Realiza el movimiento hacia adelante y luego hacia atrás."
+          ],
+          "tecnica_respiracion": "Respira de manera natural y continua.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Elevar los hombros hacia las orejas.",
+              "correccion": "Mantén los hombros deprimidos (hacia abajo y atrás)."
+            }
+          ],
+          "progresion": "Usar mancuernas muy ligeras (0.5-1 kg).",
+          "regresion": "Shoulder Rolls (Círculos de Hombros)."
+        }
+      ],
+      "parte_principal": [
+        {
+          "nombre_ejercicio": "Pull-up (Dominada Prona)",
+          "series": 4,
+          "repeticiones": "5-8",
+          "descanso": "120-180 segundos",
+          "musculos_principales": "Dorsal ancho, Romboides, Trapecio (medio e inferior).",
+          "musculos_secundarios": "Bíceps braquial, Deltoides posterior, Core.",
+          "instrucciones": [
+            "Agarra la barra con las palmas mirando hacia adelante, con una separación mayor a la de los hombros.",
+            "Cuelga con los brazos completamente extendidos.",
+            "Inicia el movimiento retrayendo y deprimiendo las escápulas.",
+            "Tira con la espalda y los brazos hasta que la barbilla sobrepase la barra.",
+            "Baja de forma controlada."
+          ],
+          "tecnica_respiracion": "Inhala abajo, exhala con fuerza al subir.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Usar impulso (kipping).",
+              "correccion": "Mantén el core y los glúteos activados para minimizar el balanceo."
+            }
+          ],
+          "progresion": "Dominadas con lastre.",
+          "regresion": "Negativas de Dominadas."
+        },
+        {
+          "nombre_ejercicio": "Dips (Fondos en Paralelas o en Banco)",
+          "series": 4,
+          "repeticiones": "8-12",
+          "descanso": "90-120 segundos",
+          "musculos_principales": "Tríceps braquial, Pectoral mayor, Deltoides anterior.",
+          "musculos_secundarios": "Romboides, Trapecio inferior, Dorsal ancho.",
+          "instrucciones": [
+            "Sujeta las barras o el borde de un banco y extiende los brazos.",
+            "Mantén el pecho erguido y los hombros lejos de las orejas.",
+            "Inhala al bajar de forma controlada hasta que los hombros estén ligeramente por debajo de los codos.",
+            "Exhala y empuja con fuerza para subir."
+          ],
+          "tecnica_respiracion": "Inhala al bajar, exhala al subir.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Hombros elevados y rotados internamente.",
+              "correccion": "Mantén una retracción y depresión escapular activa ('sacar pecho')."
+            }
+          ],
+          "progresion": "Dips con lastre.",
+          "regresion": "Dips en banco con rodillas flexionadas."
+        },
+        {
+          "nombre_ejercicio": "Pike Push-up (Flexión en Pica)",
+          "series": 3,
+          "repeticiones": "6-10",
+          "descanso": "90 segundos",
+          "musculos_principales": "Deltoides (anterior y medial), Tríceps braquial.",
+          "musculos_secundarios": "Pectoral mayor (clavicular), Trapecio, Serrato anterior.",
+          "instrucciones": [
+            "Comienza en posición de 'V' invertida, caderas elevadas.",
+            "Inhala y flexiona los codos, bajando la parte superior de la cabeza hacia el suelo, formando un triángulo con las manos.",
+            "Exhala y empuja el suelo con fuerza para volver a la posición inicial."
+          ],
+          "tecnica_respiracion": "Inhala al bajar, exhala al subir.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Arquear la espalda baja.",
+              "correccion": "Mantén el abdomen contraído y las caderas altas."
+            }
+          ],
+          "progresion": "Pies elevados en una superficie.",
+          "regresion": "Reducir el rango de movimiento."
+        }
+      ],
+      "enfriamiento": [
+        {
+          "nombre_ejercicio": "Thoracic Spine Windmills (Molinos Torácicos)",
+          "series": 1,
+          "repeticiones": "8-10 por lado",
+          "musculos_principales": "Rotadores torácicos, Oblicuos, Pectorales, Dorsal ancho.",
+          "musculos_secundarios": "Deltoides, Serrato anterior."
+        },
+        {
+          "nombre_ejercicio": "Estiramiento de Pectoral en Marco de Puerta",
+          "tiempo": "30 segundos por lado",
+          "musculos_principales": "Pectoral mayor y menor.",
+          "instrucciones": [
+            "Coloca el antebrazo en el marco de una puerta con el codo a 90 grados.",
+            "Da un paso adelante con la pierna del mismo lado hasta sentir un estiramiento en el pecho.",
+            "Mantén la posición sin arquear la espalda."
+          ]
+        },
+        {
+          "nombre_ejercicio": "Estiramiento de Dorsal Ancho",
+          "tiempo": "30 segundos por lado",
+          "musculos_principales": "Dorsal Ancho.",
+          "instrucciones": [
+            "De rodillas o de pie, levanta un brazo y flexiona el codo, llevando la mano hacia la espalda.",
+            "Con la otra mano, sujeta el codo y tira suavemente hacia el lado opuesto, inclinando el torso.",
+            "Siente el estiramiento a lo largo del costado del cuerpo."
+          ]
+        }
+      ]
+    },
+    {
+      "dia": "Jueves",
+      "enfoque": "Recuperación Activa y Movilidad",
+      "objetivo": "Mejorar el flujo sanguíneo, reducir la rigidez y acelerar la reparación muscular para optimizar las adaptaciones.",
+      "sesion_movilidad": [
+        {
+          "nombre_ejercicio": "Cat-Cow Stretch (Estiramiento Gato-Vaca)",
+          "series": 2,
+          "repeticiones": "10-15 ciclos",
+          "descanso": "30 segundos",
+          "musculos_principales": "Erectores espinales, Recto abdominal.",
+          "instrucciones": [
+            "En posición de cuadrupedia, inhala y arquea la espalda (Vaca).",
+            "Exhala y redondea la columna vertebral (Gato).",
+            "Sincroniza el movimiento con una respiración lenta y controlada."
+          ],
+          "tecnica_respiracion": "Inhala en Vaca, exhala en Gato.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Moverse demasiado rápido.",
+              "correccion": "Concéntrate en la respiración y el movimiento segmentario de la columna."
+            }
+          ],
+          "progresion": "Bird-Dog.",
+          "regresion": "Rango de movimiento más pequeño."
+        },
+        {
+          "nombre_ejercicio": "Thoracic Spine Windmills (Molinos Torácicos)",
+          "series": 2,
+          "repeticiones": "8-10 por lado",
+          "descanso": "Cambiar de lado",
+          "musculos_principales": "Rotadores torácicos, Oblicuos, Pectorales.",
+          "instrucciones": [
+            "Acuéstate de lado con rodillas flexionadas a 90 grados.",
+            "Extiende los brazos juntos frente a ti.",
+            "Inhala y dibuja un gran arco por encima de la cabeza con el brazo superior, rotando el torso.",
+            "Exhala al regresar lentamente."
+          ],
+          "tecnica_respiracion": "Inhala al abrir, exhala al cerrar.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "La pelvis rota junto con el torso.",
+              "correccion": "Mantén las rodillas juntas (puedes usar una almohada) para bloquear la pelvis."
+            }
+          ],
+          "progresion": "Realizar en posición de medio arrodillamiento.",
+          "regresion": "Open Book Stretch."
+        },
+        {
+          "nombre_ejercicio": "Leg Swings (Balanceos de Pierna)",
+          "series": 1,
+          "repeticiones": "15-20 cada dirección/pierna",
+          "descanso": "Cambiar de pierna",
+          "musculos_principales": "Flexores/extensores de cadera, Aductores/abductores.",
+          "instrucciones": [
+            "De pie, junto a un soporte, balancea una pierna hacia adelante y atrás como un péndulo.",
+            "Luego, de frente al soporte, balancea la pierna de lado a lado."
+          ],
+          "tecnica_respiracion": "Exhala en el punto más alto del balanceo, inhala al regresar.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Arquear la espalda o mover el torso.",
+              "correccion": "Mantén el core firme y el torso inmóvil."
+            }
+          ],
+          "progresion": "Aumentar el rango de movimiento controlado.",
+          "regresion": "Reducir el rango de movimiento."
+        },
+        {
+          "nombre_ejercicio": "Inchworm (Gusano)",
+          "series": 2,
+          "repeticiones": "6-8",
+          "descanso": "45 segundos",
+          "musculos_principales": "Isquiotibiales, Gemelos, Core, Deltoides.",
+          "instrucciones": [
+            "De pie, inclínate y coloca las manos en el suelo.",
+            "Camina con las manos hacia adelante hasta una posición de plancha.",
+            "Camina con los pies hacia las manos, manteniendo las piernas rectas.",
+            "Ponte de pie."
+          ],
+          "tecnica_respiracion": "Exhala al bajar, inhala al caminar a plancha, exhala al caminar con los pies.",
+          "fallos_comunes_y_correcciones": [
+            {
+              "fallo": "Hundimiento de caderas en la plancha.",
+              "correccion": "Contrae glúteos y abdomen."
+            }
+          ],
+          "progresion": "Añadir una flexión en la posición de plancha.",
+          "regresion": "Caminar con las manos hacia adelante y de regreso, sin mover los pies."
+        }
+      ]
+    },
+    {
+      "dia": "Viernes",
+      "enfoque": "Circuito Metabólico Full Body (Bajo Impacto)",
+      "objetivo": "Poner a trabajar todo el cuerpo en una sesión intensa para maximizar la quema de calorías al final de la semana.",
+      "calentamiento": [
+        {
+          "nombre_ejercicio": "Step-Jacks (Jumping Jacks sin salto)",
+          "series": 2,
+          "tiempo": "60 segundos",
+          "musculos_principales": "Deltoides, Glúteos, Aductores/abductores de cadera.",
+          "instrucciones": ["Da un paso lateral mientras elevas los brazos por encima de la cabeza, alterna lados a un ritmo constante."]
+        },
+        {
+          "nombre_ejercicio": "Marching in Place (Marcha en el sitio)",
+          "series": 2,
+          "tiempo": "60 segundos",
+          "musculos_principales": "Flexores de la cadera, Cuádriceps.",
+          "instrucciones": ["De pie, eleva una rodilla hacia el pecho y alterna con la otra, como si marcharas sin moverte del sitio."]
+        }
+      ],
+      "parte_principal": {
+        "tipo": "Circuito",
+        "rondas": "3-4",
+        "descanso_entre_rondas": "2 minutos",
+        "ejercicios": [
+          {
+            "nombre_ejercicio": "Flexiones Inclinadas (manos en un banco o silla)",
+            "repeticiones": "12-15",
+            "musculos_principales": "Pectoral mayor, Deltoides anterior, Tríceps braquial.",
+            "instrucciones": [
+              "Coloca las manos en una superficie elevada, cuerpo en línea recta.",
+              "Inhala al bajar el pecho hacia la superficie.",
+              "Exhala al empujar para volver al inicio."
+            ],
+            "regresion": "Usar una superficie más alta (pared)."
+          },
+          {
+            "nombre_ejercicio": "Bodyweight Squats (Sentadillas con Peso Corporal)",
+            "repeticiones": "20",
+            "musculos_principales": "Glúteos, Cuádriceps, Isquiotibiales.",
+            "instrucciones": [
+              "De pie, pies a la anchura de los hombros.",
+              "Inhala al bajar la cadera hacia atrás y abajo, manteniendo el pecho erguido.",
+              "Exhala al subir."
+            ],
+            "regresion": "Reducir la profundidad."
+          },
+          {
+            "nombre_ejercicio": "Negativas de Dominadas",
+            "repeticiones": 5,
+            "musculos_principales": "Dorsal ancho, Romboides, Trapecio.",
+            "instrucciones": [
+              "Súbete o salta a la parte más alta de la dominada (barbilla sobre la barra).",
+              "Baja de la forma más lenta y controlada posible (3-5 segundos)."
+            ],
+            "regresion": "Usar una banda elástica para controlar más el descenso."
+          },
+          {
+            "nombre_ejercicio": "Hollow Body Hold (con rodillas flexionadas)",
+            "tiempo": "30-45 segundos",
+            "musculos_principales": "Recto abdominal, Transverso del abdomen.",
+            "instrucciones": [
+              "Acuéstate boca arriba, rodillas flexionadas hacia el pecho.",
+              "Presiona la lumbar contra el suelo.",
+              "Levanta cabeza y hombros, extiende los brazos."
+            ],
+            "progresion": "Extender lentamente las piernas."
+          }
+        ]
+      },
+      "enfriamiento": [
+        {
+          "nombre_ejercicio": "Inchworm (Gusano)",
+          "series": 1,
+          "repeticiones": "6-8"
+        },
+        {
+          "nombre_ejercicio": "Estiramientos suaves de cuerpo completo",
+          "tiempo": "30 segundos por grupo muscular principal"
+        }
+      ]
+    },
+    {
+      "dia": "Sábado",
+      "enfoque": "Descanso Total y Supercompensación",
+      "objetivo": "Permitir que el cuerpo se recupere, repare y reconstruya más fuerte. Aquí es donde ocurren las adaptaciones y el progreso real.",
+      "recomendaciones": [
+        "Nutrición: Mantén una alta ingesta de proteínas para facilitar la reparación muscular.",
+        "Hidratación: Bebe abundante agua durante todo el día.",
+        "Sueño: Prioriza un sueño de calidad de 7-9 horas.",
+        "Actividad: Muy ligera, como una caminata suave, o descanso completo si el cuerpo lo pide."
+      ]
+    },
+    {
+      "dia": "Domingo",
+      "enfoque": "Recuperación Activa y Movilidad Profunda",
+      "objetivo": "Cerrar la semana mejorando el rango de movimiento y preparando el cuerpo para la siguiente semana de entrenamiento.",
+      "sesion_movilidad": [
+        {
+          "nombre_ejercicio": "Inchworm (Gusano)",
+          "series": 2,
+          "repeticiones": "6-8 lentas",
+          "musculos_principales": "Isquiotibiales, Gemelos, Core, Deltoides.",
+          "instrucciones": [
+            "De pie, inclínate y coloca las manos en el suelo.",
+            "Camina con las manos hacia adelante hasta una posición de plancha.",
+            "Camina con los pies hacia las manos, manteniendo las piernas rectas.",
+            "Ponte de pie."
+          ]
+        },
+        {
+          "nombre_ejercicio": "Cat-Cow Stretch (Estiramiento Gato-Vaca)",
+          "series": 2,
+          "repeticiones": "10-15 ciclos",
+          "musculos_principales": "Erectores espinales, Recto abdominal.",
+          "instrucciones": [
+            "En posición de cuadrupedia, inhala y arquea la espalda (Vaca).",
+            "Exhala y redondea la columna vertebral (Gato)."
+          ]
+        },
+        {
+          "nombre_ejercicio": "Zancada Estática con Torsión",
+          "series": 2,
+          "repeticiones": "8-10 por lado",
+          "musculos_principales": "Cuádriceps, Glúteos, Isquiotibiales, Oblicuos.",
+          "instrucciones": [
+            "Da un paso adelante y baja a una posición de zancada estática.",
+            "Manteniendo la posición, junta las manos frente al pecho.",
+            "Lentamente, rota el torso hacia el lado de la pierna adelantada.",
+            "Regresa al centro y completa las repeticiones antes de cambiar de lado."
+          ]
+        }
+      ]
+    }
+  ]
+}

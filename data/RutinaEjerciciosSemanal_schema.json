@@ -1,0 +1,180 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Esquema del Plan de Entrenamiento Semanal",
+  "description": "Define la estructura para un plan de entrenamiento semanal detallado.",
+  "type": "object",
+  "properties": {
+    "plan_semanal": {
+      "description": "Una lista que contiene los planes para cada día de la semana.",
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/DiaDeEntrenamiento"
+      }
+    }
+  },
+  "required": [
+    "plan_semanal"
+  ],
+  "definitions": {
+    "DiaDeEntrenamiento": {
+      "description": "Representa el plan de entrenamiento para un día específico.",
+      "type": "object",
+      "properties": {
+        "dia": {
+          "type": "string",
+          "description": "El día de la semana (ej. 'Lunes')."
+        },
+        "enfoque": {
+          "type": "string",
+          "description": "El enfoque principal del entrenamiento del día."
+        },
+        "objetivo": {
+          "type": "string",
+          "description": "El objetivo general de la sesión."
+        },
+        "calentamiento": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Ejercicio"
+          }
+        },
+        "parte_principal": {
+          "oneOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/Ejercicio"
+              }
+            },
+            {
+              "$ref": "#/definitions/Circuito"
+            }
+          ]
+        },
+        "enfriamiento": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Ejercicio"
+          }
+        },
+        "sesion_movilidad": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Ejercicio"
+          }
+        },
+        "recomendaciones": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "dia",
+        "enfoque",
+        "objetivo"
+      ]
+    },
+    "Ejercicio": {
+      "description": "Representa un único ejercicio con todos sus detalles.",
+      "type": "object",
+      "properties": {
+        "nombre_ejercicio": {
+          "type": "string"
+        },
+        "series": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "repeticiones": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "tiempo": {
+          "type": "string"
+        },
+        "descanso": {
+          "type": "string"
+        },
+        "musculos_principales": {
+          "type": "string"
+        },
+        "musculos_secundarios": {
+          "type": "string"
+        },
+        "instrucciones": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tecnica_respiracion": {
+          "type": "string"
+        },
+        "fallos_comunes_y_correcciones": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "fallo": {
+                "type": "string"
+              },
+              "correccion": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "fallo",
+              "correccion"
+            ]
+          }
+        },
+        "progresion": {
+          "type": "string"
+        },
+        "regresion": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "nombre_ejercicio"
+      ]
+    },
+    "Circuito": {
+      "description": "Representa una sesión de entrenamiento en formato de circuito.",
+      "type": "object",
+      "properties": {
+        "tipo": {
+          "type": "string",
+          "const": "Circuito"
+        },
+        "rondas": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "descanso_entre_rondas": {
+          "type": "string"
+        },
+        "ejercicios": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Ejercicio"
+          }
+        }
+      },
+      "required": [
+        "tipo",
+        "rondas",
+        "descanso_entre_rondas",
+        "ejercicios"
+      ]
+    }
+  }
+}

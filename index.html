@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GemaFit - Tu Plan de Fitness Interactivo</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.7.77/Tone.js"></script>
+    <link href="./output.css" rel="stylesheet">
+    <link href="./src/output.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            background-image: radial-gradient(circle at top right, #1e293b, #0f172a 70%);
+        }
+        .modal-backdrop {
+            background-color: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(8px);
+        }
+        .tab-active {
+            background-color: #a3e635;
+            color: #1e293b;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .accordion-toggle.active .accordion-icon {
+            transform: rotate(180deg);
+        }
+        ::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#1e293b}::-webkit-scrollbar-thumb{background:#475569;border-radius:4px}::-webkit-scrollbar-thumb:hover{background:#a3e635}
+    </style>
+</head>
+
+<body class="antialiased">
+    
+    <div id="app-container" class="min-h-screen p-4 sm:p-6 lg:p-8">
+        <header class="text-center mb-8">
+            <h1 class="text-4xl sm:text-5xl font-black text-white tracking-tight">
+                <span class="text-lime-400">Gema</span>Fit Planner
+            </h1>
+            <p class="text-slate-400 mt-2 max-w-2xl mx-auto">Tu asistente de fitness personal. Carga tu rutina, utiliza las herramientas y conquista tus metas.</p>
+        </header>
+        
+        <main id="main-content" class="hidden">
+             <div class="flex justify-center space-x-4 mb-8">
+                <button id="plans-btn" class="bg-lime-400/90 text-slate-900 font-bold py-2 px-5 rounded-lg shadow-lg hover:bg-lime-300 transition-colors duration-300">
+                    Planes
+                </button>
+            </div>
+            
+            <div id="day-selector" class="flex flex-wrap justify-center gap-2 mb-8"></div>
+            <div id="routine-container"></div>
+        </main>
+        
+        <div id="initial-upload-screen" class="hidden text-center max-w-xl mx-auto mt-20 p-8 bg-slate-800/80 rounded-2xl border border-slate-700 backdrop-blur-sm">
+             <svg class="mx-auto h-12 w-12 text-lime-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5" />
+            </svg>
+            <h2 class="mt-4 text-2xl font-bold text-white">¡Bienvenido a GemaFit!</h2>
+            <p class="mt-2 text-slate-400">Para comenzar, por favor, sube tu plan de entrenamiento en formato JSON.</p>
+            <div class="mt-6">
+                <button id="initial-upload-btn" class="bg-lime-400/90 text-slate-900 font-bold py-3 px-6 rounded-lg shadow-lg hover:bg-lime-300 transition-all duration-300 transform hover:scale-105">
+                    Cargar mi primer plan
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <button id="tools-btn" class="fixed bottom-6 right-6 z-40 bg-lime-400/90 text-slate-900 p-4 rounded-full shadow-lg hover:bg-lime-300 transition-transform duration-300 hover:scale-110 focus:outline-none focus:ring-2 focus:ring-lime-500">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+        </svg>
+    </button>
+    
+    <div id="tools-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop">
+        <div class="bg-slate-800 border border-slate-700 rounded-2xl shadow-2xl w-full max-w-md p-6 text-white relative">
+            <button id="close-tools-modal" class="absolute top-4 right-4 text-slate-400 hover:text-white text-3xl leading-none">&times;</button>
+            <div class="flex border-b border-slate-600 mb-4">
+                <button data-tab="tabata" class="tool-tab tab-active flex-1 py-2 font-semibold transition">Tábata</button>
+                <button data-tab="stopwatch" class="tool-tab flex-1 py-2 font-semibold transition">Cronómetro</button>
+                <button data-tab="timer" class="tool-tab flex-1 py-2 font-semibold transition">Temporizador</button>
+            </div>
+            <div id="tabata-content" class="tool-content"></div>
+            <div id="stopwatch-content" class="tool-content hidden"></div>
+            <div id="timer-content" class="tool-content hidden"></div>
+        </div>
+    </div>
+
+    <div id="plans-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop">
+        <div class="bg-slate-800 border border-slate-700 rounded-2xl shadow-2xl w-full max-w-md p-6 text-white relative">
+            <button id="close-plans-modal" class="absolute top-4 right-4 text-slate-400 hover:text-white text-3xl leading-none">&times;</button>
+            <h2 class="text-2xl font-bold text-lime-400 mb-4">Gestión de Planes</h2>
+            <div class="space-y-4">
+                <div>
+                    <label for="active-plan-selector" class="block text-sm font-medium text-slate-300 mb-1">Plan Activo</label>
+                    <select id="active-plan-selector" class="w-full bg-slate-700 border border-slate-600 rounded-md p-2 text-white focus:ring-lime-500 focus:border-lime-500"></select>
+                </div>
+                <div>
+                     <label for="upload-plan-btn" class="block text-sm font-medium text-slate-300 mb-1">Añadir Nuevo Plan</label>
+                    <button id="upload-plan-btn" class="w-full bg-lime-400/90 text-slate-900 font-bold py-2 px-4 rounded-md hover:bg-lime-300 transition-colors">Cargar archivo JSON...</button>
+                    <input type="file" id="plan-file-input" class="hidden" accept=".json">
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mt-4 mb-2">Planes Guardados</h3>
+                    <div id="saved-plans-list" class="space-y-2 max-h-48 overflow-y-auto pr-2"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <template id="tabata-template">
+        <div class="text-center space-y-4">
+            <div id="tabata-display" class="text-6xl font-bold font-mono">00:00</div>
+            <div id="tabata-status" class="text-xl text-lime-400 h-7">Configurar</div>
+            <div class="grid grid-cols-3 gap-2 text-sm">
+                <label>Trabajo (s) <input id="tabata-work" type="number" value="20" class="w-full bg-slate-700 p-1 rounded text-center"></label>
+                <label>Descanso (s) <input id="tabata-rest" type="number" value="10" class="w-full bg-slate-700 p-1 rounded text-center"></label>
+                <label>Rondas <input id="tabata-rounds" type="number" value="8" class="w-full bg-slate-700 p-1 rounded text-center"></label>
+            </div>
+            <div class="flex justify-center gap-4">
+                <button id="tabata-start" class="bg-green-500/90 text-white font-bold px-6 py-2 rounded-lg hover:bg-green-600 transition">Iniciar</button>
+                <button id="tabata-stop" class="bg-red-500/90 text-white font-bold px-6 py-2 rounded-lg hover:bg-red-600 transition">Detener</button>
+            </div>
+        </div>
+    </template>
+
+    <template id="stopwatch-template">
+        <div class="text-center space-y-4">
+            <div id="stopwatch-display" class="text-6xl font-bold font-mono">00:00.00</div>
+            <div class="flex justify-center gap-4">
+                <button id="stopwatch-start" class="bg-green-500/90 text-white font-bold px-6 py-2 rounded-lg hover:bg-green-600 transition">Iniciar</button>
+                <button id="stopwatch-pause" class="bg-yellow-500/90 text-white font-bold px-6 py-2 rounded-lg hover:bg-yellow-600 transition">Pausar</button>
+                <button id="stopwatch-reset" class="bg-red-500/90 text-white font-bold px-6 py-2 rounded-lg hover:bg-red-600 transition">Reiniciar</button>
+            </div>
+        </div>
+    </template>
+
+    <template id="timer-template">
+        <div class="text-center space-y-4">
+            <div id="timer-display" class="text-6xl font-bold font-mono">00:00</div>
+            <div class="flex justify-center items-end gap-2 text-sm">
+                <label>Minutos<input id="timer-minutes" type="number" value="5" min="0" class="w-full bg-slate-700 p-1 rounded text-center"></label>
+                <label>Segundos<input id="timer-seconds" type="number" value="0" min="0" max="59" class="w-full bg-slate-700 p-1 rounded text-center"></label>
+            </div>
+            <div class="flex justify-center gap-4 mt-2">
+                <button id="timer-start" class="bg-green-500/90 text-white font-bold px-6 py-2 rounded-lg hover:bg-green-600 transition">Iniciar</button>
+                <button id="timer-reset" class="bg-red-500/90 text-white font-bold px-6 py-2 rounded-lg hover:bg-red-600 transition">Reiniciar</button>
+            </div>
+        </div>
+    </template>
+    
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>

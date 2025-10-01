@@ -1,0 +1,25 @@
+# Dependencias de Node.js
+node_modules/
+
+# Archivos de build y distribución
+dist/
+
+# Logs y reportes de errores
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración del editor de código
+.vscode/
+.idea/
+.atom/
+*.swp
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
